@@ -1,0 +1,9 @@
+{
+  "name": "hola-devops",
+  "version": "1.0.0",
+  "description": "App Hola Mundo para práctica DevOps",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  }
+}
